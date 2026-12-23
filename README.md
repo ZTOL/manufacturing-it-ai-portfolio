@@ -15,8 +15,9 @@ I help businesses connect fragmented systems, improve data quality, and turn ope
 ### Run the demo
 
 1. Download or clone the repository and open `integration-lab.html` in a modern browser. No server, account, or API key is needed.
-2. Click **Reconcile data**, review the output, then edit a source item alias in the mapping JSON or change a production quantity and run again.
-3. Export a JSON report or generate an operations brief.
+2. Use **Sample CSV** to download input templates, then **Import CSV** to load ERP orders, item mappings, or MES events. The UTF-8 comma-delimited CSV files must use the indicated column headers; the demo also supports direct JSON editing.
+3. Click **Reconcile data**, review the output, then edit a source item alias in the mapping JSON or change a production quantity and run again.
+4. Export the order-level and exception reports as Excel-readable CSV files, export the combined JSON report, or generate an operations brief.
 
 For a reproducible command-line implementation, run `python reconcile.py` or `python reconcile.py --self-test`. Python 3.9+ and the standard library are sufficient.
 
